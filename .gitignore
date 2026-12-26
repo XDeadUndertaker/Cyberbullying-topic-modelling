@@ -1,0 +1,13 @@
+# Tweet data: contains usernames and abusive text, so it is never uploaded
+cyberbullying_tweets.csv
+sample_clean.csv
+all_model_topics.csv
+*.npy
+*.zip
+
+# Written next to the notebook on each run; the published copies are in results/
+/tuning_*.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
