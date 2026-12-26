@@ -92,7 +92,3 @@ Example tweets are hidden unless you set `SHOW_TWEETS = True` in Cell 3. If you 
 - Dataset: andrewmvd, *Cyberbullying Classification*, [Kaggle](https://www.kaggle.com/datasets/andrewmvd/cyberbullying-classification). It is not included here, because it contains usernames and abusive text.
 - J. Wang, K. Fu and C.-T. Lu, "SOSNet: A graph convolutional network approach to fine-grained cyberbullying detection," *IEEE Int. Conf. Big Data*, 2020, pp. 1699-1708.
 - M. Grootendorst, "BERTopic: Neural topic modeling with a class-based TF-IDF procedure," [arXiv:2203.05794](https://arxiv.org/abs/2203.05794), 2022.
-
-## Use of AI
-
-This started as a university machine learning project. AI tools helped prepare this public version: hiding tweet text, adding the label-free and seed checks, and writing this README.
